@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,6 +22,7 @@
             margin: 0 auto;
             padding: 0 24px;
         }
+        /* Header / Nav */
         .navbar {
             background: white;
             border-bottom: 1px solid #e5e7eb;
@@ -38,7 +38,6 @@
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
-            gap: 12px;
         }
         .logo {
             font-weight: 800;
@@ -55,12 +54,12 @@
             border-radius: 40px;
             font-weight: 500;
             transition: all 0.2s;
-            cursor: pointer;
         }
         .btn-outline:hover {
             border-color: #f59e0b;
             background: #fffbeb;
         }
+        /* Hero */
         .hero {
             padding: 60px 0 40px;
             text-align: center;
@@ -123,6 +122,7 @@
             background: #d97706;
             transform: scale(1.02);
         }
+        /* features grid */
         .features {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -148,6 +148,7 @@
             font-size: 1.4rem;
             margin-bottom: 12px;
         }
+        /* video section */
         .video-section {
             background: #1f2937;
             border-radius: 32px;
@@ -164,6 +165,7 @@
             border: 2px dashed #f59e0b;
             cursor: pointer;
         }
+        /* product inclusions */
         .inclusion-grid {
             display: grid;
             grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
@@ -178,6 +180,7 @@
             padding: 12px 16px;
             border-radius: 48px;
         }
+        /* newsletter */
         .newsletter {
             background: linear-gradient(135deg, #fef9e3, #fef2d6);
             border-radius: 32px;
@@ -206,41 +209,11 @@
             color: #6b7280;
             font-size: 0.85rem;
         }
-        .setup-instructions, .deploy-guide {
-            background: #eef2ff;
-            border-left: 5px solid #f59e0b;
-            padding: 24px;
-            margin: 40px 0;
-            border-radius: 20px;
-            font-size: 0.9rem;
-        }
-        .deploy-guide {
-            background: #ecfdf5;
-            border-left-color: #10b981;
-        }
-        .platform-card {
-            background: white;
-            border-radius: 16px;
-            padding: 16px;
-            margin-bottom: 20px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-        }
-        .platform-card h4 {
-            font-size: 1.2rem;
-            margin-bottom: 8px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .steps {
-            margin: 12px 0 0 20px;
-        }
         @media (max-width: 640px) {
             h1 { font-size: 2rem; }
             .hero { padding: 40px 0 20px; }
             .container { padding: 0 16px; }
             .btn-primary { padding: 12px 24px; }
-            .nav-inner { justify-content: center; text-align: center; }
         }
         .cta-group {
             display: flex;
@@ -251,25 +224,6 @@
         }
         a {
             text-decoration: none;
-        }
-        code {
-            background: #1f2937;
-            color: #fbbf24;
-            padding: 2px 6px;
-            border-radius: 8px;
-            font-family: monospace;
-            font-size: 0.85rem;
-        }
-        hr {
-            margin: 30px 0;
-            border: 1px solid #e5e7eb;
-        }
-        .warning-box {
-            background: #fee2e2;
-            border-left: 4px solid #dc2626;
-            padding: 12px;
-            margin: 16px 0;
-            border-radius: 12px;
         }
     </style>
 </head>
@@ -282,103 +236,10 @@
     </div>
 
     <main class="container">
-        <!-- QUICK SETUP INSTRUCTIONS -->
-        <div class="setup-instructions">
-            <h3>📌 HOW TO USE THIS CODE (2 minutes)</h3>
-            <div class="warning-box">
-                ⚠️ <strong>IMPORTANT:</strong> Before pasting, replace the two placeholder links inside the <code>&lt;script&gt;</code> tag (search for <code>GUMROAD_URL</code> and <code>BEACONS_URL</code>).
-            </div>
-            <ol style="margin-top: 12px; margin-left: 20px;">
-                <li>Copy the entire code block above (from <code>&lt;!DOCTYPE html&gt;</code> to <code>&lt;/html&gt;</code>).</li>
-                <li>Go to any of the free website platforms listed below.</li>
-                <li>Paste the code into their editor or drag‑and‑drop the HTML file.</li>
-                <li><strong>Replace the two placeholder links</strong> (your Gumroad product URL and your Beacons link-in-bio).</li>
-                <li>Publish and share your link.</li>
-            </ol>
-        </div>
-
-        <!-- TOP 5 FREE DEPLOYMENT PLATFORMS (corrected & verified) -->
-        <div class="deploy-guide">
-            <h3>🚀 TOP 5 FREE WEBSITE GENERATORS (paste this code & go live)</h3>
-            <p style="margin-bottom: 16px;">No credit card required. No technical skills needed. Choose one:</p>
-
-            <div class="platform-card">
-                <h4>🥇 1. Netlify Drop – Easiest & most reliable (1 minute)</h4>
-                <p><strong>Pros:</strong> No account required, drag & drop, instant HTTPS, can add custom domain later. <strong>Cons:</strong> Random subdomain.</p>
-                <div class="steps">
-                    <p><strong>Steps:</strong></p>
-                    <ol>
-                        <li>Save this HTML code as <code>index.html</code> on your computer (File → Save As).</li>
-                        <li>Go to <strong>app.netlify.com/drop</strong>.</li>
-                        <li>Drag your <code>index.html</code> file into the browser window.</li>
-                        <li>Copy the generated URL (e.g., <code>random-name.netlify.app</code>) and share it.</li>
-                    </ol>
-                </div>
-            </div>
-
-            <div class="platform-card">
-                <h4>💰 2. HTMLPub – Test with 7‑day expiry (1 minute)</h4>
-                <p><strong>Pros:</strong> Built‑in analytics, forms, AI editing. <strong>Cons:</strong> Free pages expire after 7 days.</p>
-                <div class="steps">
-                    <ol>
-                        <li>Go to <strong>htmlpub.app</strong>.</li>
-                        <li>Click “New Page” → “Paste HTML”.</li>
-                        <li>Paste the entire code into the editor.</li>
-                        <li>Click “Publish” → get a link like <code>htmlpub.app/random</code>.</li>
-                        <li>Share it. (Upgrade for custom domain if it works.)</li>
-                    </ol>
-                </div>
-            </div>
-
-            <div class="platform-card">
-                <h4>🧩 3. Weejur – Permanent free hosting via GitHub (2 minutes)</h4>
-                <p><strong>Pros:</strong> Completely free, permanent. <strong>Cons:</strong> Requires a free GitHub account (30 sec to create).</p>
-                <div class="steps">
-                    <ol>
-                        <li>Create a free account at <strong>github.com</strong> (if you don’t have one).</li>
-                        <li>Go to <strong>weejur.com</strong>.</li>
-                        <li>Paste the HTML code into the box.</li>
-                        <li>Click “Publish” → it creates a GitHub repo and gives you a live link.</li>
-                    </ol>
-                </div>
-            </div>
-
-            <div class="platform-card">
-                <h4>🌐 4. Pages Drop – Professional, custom domain ready (3 minutes)</h4>
-                <p><strong>Pros:</strong> Free SSL, fast global CDN, can add your own domain later. <strong>Cons:</strong> Requires account (free).</p>
-                <div class="steps">
-                    <ol>
-                        <li>Go to <strong>pages.drop</strong> (from Tencent Cloud).</li>
-                        <li>Sign in with Google or GitHub (free).</li>
-                        <li>Drag and drop your <code>index.html</code> file (or a folder containing it).</li>
-                        <li>It deploys instantly and gives you a <code>*.pages.drop</code> URL.</li>
-                    </ol>
-                </div>
-            </div>
-
-            <div class="platform-card">
-                <h4>👑 5. Vercel – Developer favorite, free tier (3 minutes)</h4>
-                <p><strong>Pros:</strong> Very fast, automatic HTTPS, generous free tier. <strong>Cons:</strong> Requires a free account and the Vercel CLI or drag‑drop via their dashboard.</p>
-                <div class="steps">
-                    <ol>
-                        <li>Go to <strong>vercel.com</strong> and sign up (free).</li>
-                        <li>Click “Add New” → “Project”.</li>
-                        <li>Drag and drop a folder containing your <code>index.html</code> file.</li>
-                        <li>Vercel deploys it and gives you a <code>.vercel.app</code> URL.</li>
-                    </ol>
-                </div>
-            </div>
-
-            <p style="margin-top: 16px; font-size: 0.85rem; background: #fef9c3; padding: 8px; border-radius: 12px;">
-            ✅ <strong>Recommendation:</strong> Start with <strong>Netlify Drop</strong> or <strong>HTMLPub</strong> to test your product idea. Once you make your first sale, move to <strong>Pages Drop</strong> or <strong>Vercel</strong> for a permanent custom domain.
-            </p>
-        </div>
-
-        <!-- SALES PAGE CONTENT (polished) -->
         <section class="hero">
             <div class="badge">🔥 2025 LAUNCH — LIMITED PRICE</div>
             <h1>Buy a Business With <span style="color:#f59e0b;">$0 Down</span>.<br>Complete System.</h1>
-            <p class="hero-sub">The exact blueprint: Warren Buffett's patience + Kiyosaki's asset-building mindset. Seller financing, earnouts, master leases — no cash, no excuses.</p>
+            <p class="hero-sub">The exact blueprint Warren Buffett's patience + Kiyosaki's asset-building mindset. Seller financing, earnouts, master leases — no cash, no excuses.</p>
             <div>
                 <span class="price">$25</span>
                 <span class="old-price">$197</span>
@@ -390,61 +251,66 @@
             <p style="margin-top: 16px; font-size: 0.85rem;">✔ Instant PDF + Videos + Templates + Calculators</p>
         </section>
 
+        <!-- AI Avatar video section -->
         <div class="video-section">
             <h2 style="color: white;">🎬 Your AI Avatar Explainer</h2>
             <p style="margin-top: 8px; opacity: 0.9;">Meet your digital spokesperson — exactly how to close your first deal</p>
             <div class="video-placeholder" id="videoTrigger">
-                <div style="font-size: 3rem;" aria-hidden="true">▶️</div>
+                <div style="font-size: 3rem;">▶️</div>
                 <p style="margin-top: 12px;">Click to watch “No‑Money‑Down Acquisition” (2 min demo)</p>
                 <span style="background: #f59e0b; padding: 6px 14px; border-radius: 30px; font-size: 0.8rem;">Preview inside kit</span>
             </div>
             <p style="margin-top: 16px; font-size: 0.85rem;">Full 12‑video masterclass included with purchase</p>
         </div>
 
+        <!-- What's inside -->
         <h2 style="font-size: 2rem; margin: 32px 0 16px;">📦 Everything You Get</h2>
         <div class="inclusion-grid">
-            <div class="check-item"><span aria-hidden="true">📘</span> 200‑Page Workbook (A‑Z)</div>
-            <div class="check-item"><span aria-hidden="true">🧮</span> Seller Financing Calculator</div>
-            <div class="check-item"><span aria-hidden="true">📄</span> Promissory Note Template</div>
-            <div class="check-item"><span aria-hidden="true">✍️</span> Letter of Intent (LOI)</div>
-            <div class="check-item"><span aria-hidden="true">⚖️</span> Asset Purchase Agreement draft</div>
-            <div class="check-item"><span aria-hidden="true">🔁</span> Earnout Projector Sheet</div>
-            <div class="check-item"><span aria-hidden="true">🤖</span> AI Avatar Explainer Video</div>
-            <div class="check-item"><span aria-hidden="true">📹</span> 12 Video Masterclasses</div>
-            <div class="check-item"><span aria-hidden="true">🏪</span> Broker & Marketplace Directory</div>
-            <div class="check-item"><span aria-hidden="true">📱</span> 60 Days Social Media Kit</div>
-            <div class="check-item"><span aria-hidden="true">📊</span> Cash Flow Analyzer</div>
-            <div class="check-item"><span aria-hidden="true">🗣️</span> Private Community Access</div>
+            <div class="check-item">📘 200‑Page Workbook (A‑Z)</div>
+            <div class="check-item">🧮 Seller Financing Calculator</div>
+            <div class="check-item">📄 Promissory Note Template</div>
+            <div class="check-item">✍️ Letter of Intent (LOI)</div>
+            <div class="check-item">⚖️ Asset Purchase Agreement draft</div>
+            <div class="check-item">🔁 Earnout Projector Sheet</div>
+            <div class="check-item">🤖 AI Avatar Explainer Video</div>
+            <div class="check-item">📹 12 Video Masterclasses</div>
+            <div class="check-item">🏪 Broker & Marketplace Directory</div>
+            <div class="check-item">📱 60 Days Social Media Kit</div>
+            <div class="check-item">📊 Cash Flow Analyzer</div>
+            <div class="check-item">🗣️ Private Community Access</div>
         </div>
 
+        <!-- Detailed features -->
         <div class="features">
             <div class="feature-card">
-                <div class="emoji-big" aria-hidden="true">🧠</div>
+                <div class="emoji-big">🧠</div>
                 <h3>Seller Financing Engine</h3>
                 <p>Structure a $0‑down deal: seller becomes your bank. Learn the exact negotiation scripts and promissory note.</p>
             </div>
             <div class="feature-card">
-                <div class="emoji-big" aria-hidden="true">⚖️</div>
+                <div class="emoji-big">⚖️</div>
                 <h3>Legal & State References</h3>
                 <p>Understand UCC Article 9, asset vs stock purchase, and where to find Colorado / other state regulations.</p>
             </div>
             <div class="feature-card">
-                <div class="emoji-big" aria-hidden="true">📈</div>
+                <div class="emoji-big">📈</div>
                 <h3>Earnouts & Master Lease</h3>
                 <p>Bridge valuation gaps and control a business with zero capital. Real examples from laundromats to service companies.</p>
             </div>
             <div class="feature-card">
-                <div class="emoji-big" aria-hidden="true">🤝</div>
+                <div class="emoji-big">🤝</div>
                 <h3>Money Partner Recruiting</h3>
                 <p>Find silent investors, split equity, keep operating control — templates included.</p>
             </div>
         </div>
 
+        <!-- Social proof / Testimonial mock -->
         <div style="background: #eef2ff; border-radius: 28px; padding: 32px; margin: 40px 0; text-align: center;">
             <p style="font-style: italic; font-size: 1.1rem;">“Used the seller financing template and bought a $300k landscaping business with $0 down. This kit is a goldmine.”</p>
             <p style="margin-top: 12px; font-weight: 600;">— Alex M., first-time acquirer</p>
         </div>
 
+        <!-- Newsletter lead capture -->
         <div class="newsletter">
             <h2>📧 Free Training: 3 No‑Money‑Down Methods</h2>
             <p>Enter your email and get the short video series (no purchase required). Plus updates on new contracts.</p>
@@ -453,9 +319,9 @@
                 <button class="btn-primary" id="newsletterBtn" style="background: #111827;">Get Free Video →</button>
             </div>
             <p style="font-size: 0.75rem; margin-top: 20px;">We respect your privacy. Unsubscribe anytime.</p>
-            <!-- For production: replace the alert with a real form action (e.g., Formspree, Getform) -->
         </div>
 
+        <!-- Final CTA -->
         <div style="text-align: center; margin: 40px 0 60px;">
             <a href="#" id="buyNowBtn2" class="btn-primary" style="background: #d97706; padding: 16px 40px; font-size: 1.2rem;">🚀 Buy Now – $25 Lifetime Access</a>
         </div>
@@ -469,17 +335,15 @@
     </footer>
 
     <script>
-        // ============================================================
-        // 🔁 REPLACE THESE TWO LINKS WITH YOUR ACTUAL LINKS 🔁
-        // ============================================================
-        const GUMROAD_URL = "https://gum.co/your-product-link";   // <-- CHANGE THIS to your Gumroad product URL
-        const BEACONS_URL = "https://beacons.ai/yourusername";    // <-- CHANGE THIS to your Beacons link-in-bio
+        // Replace these placeholder URLs with your actual links after you create your Gumroad product and Beacons page.
+        const GUMROAD_URL = "https://gum.co/your-product-link";      // <-- CHANGE THIS
+        const BEACONS_URL = "https://beacons.ai/yourusername";       // <-- CHANGE THIS
 
-        // Do not edit below unless you know what you're doing
+        // Helper to open URLs
         function redirectToGumroad(e) {
             e.preventDefault();
             if (GUMROAD_URL === "https://gum.co/your-product-link") {
-                alert("⚠️ Action required: Replace GUMROAD_URL inside the <script> tag with your actual Gumroad product link.");
+                alert("⚠️ Action required: You need to replace the GUMROAD_URL inside the <script> with your actual Gumroad product link.\n\n1. Create product on Gumroad\n2. Copy link\n3. Paste it into the script.");
                 return;
             }
             window.open(GUMROAD_URL, "_blank");
@@ -494,21 +358,23 @@
             window.open(BEACONS_URL, "_blank");
         }
 
+        // Video placeholder demo (shows message about content inside kit)
         function showVideoPreview() {
-            alert("🎬 This is a preview. The full AI avatar video + 12 masterclasses are included in the $25 kit. Click 'Get Instant Access' to purchase.");
+            alert("🎬 FULL AI AVATAR VIDEO + 12 video lessons are included in the $25 kit.\n\nThis preview shows what you get: step-by-step seller financing walkthrough, deal analysis, and contract explanations.");
         }
 
+        // Newsletter simulation (replace with real form handling later)
         function handleNewsletter() {
             const email = document.getElementById('emailInput').value;
             if (!email || !email.includes('@')) {
                 alert("Please enter a valid email address to receive the free training.");
                 return;
             }
-            // Replace this alert with a real form POST when you have a backend (e.g., Formspree)
-            alert(`Thanks! The free 3-video series will be sent to ${email} within minutes. (Set up a free ConvertKit or Mailchimp automation.)`);
+            alert(`Thanks! The free 3-video series will be sent to ${email} within minutes. (You can set up a free ConvertKit or Mailchimp automation.)`);
             document.getElementById('emailInput').value = '';
         }
 
+        // Attach event listeners after DOM ready
         document.addEventListener('DOMContentLoaded', function() {
             const buyBtns = document.querySelectorAll('#buyNowBtn, #buyNowBtn2');
             buyBtns.forEach(btn => btn.addEventListener('click', redirectToGumroad));
@@ -525,4 +391,3 @@
     </script>
 </body>
 </html>
-```
